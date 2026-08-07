@@ -7,11 +7,9 @@
   "type": "module",
   "main": "main.js",
   "types": "main.d.ts",
-  "browser": "browser.min.js",
   "files": [
     "main.js",
-    "main.d.ts",
-    "browser.min.js"
+    "main.d.ts"
   ],
   "repository": {
     "type": "git",

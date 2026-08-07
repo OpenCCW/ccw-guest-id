@@ -6,11 +6,11 @@
 
 ### jsDelivr
 
-参考 https://www.jsdelivr.com/package/npm/@bddjr/ccw-guest-id
+参考 https://www.jsdelivr.com/package/gh/bddjr/ccw-guest-id
 
 ```js
 // ctrl+shift+i 打开开发者工具，然后粘贴到控制台
-await fetch('https://cdn.jsdelivr.net/npm/@bddjr/ccw-guest-id').then(async r => {
+await fetch('https://cdn.jsdelivr.net/gh/bddjr/ccw-guest-id@HEAD/browser.min.js').then(async r => {
     if (!r.ok) throw Error(`${r.status} ${r.statusText}`);
     (0, eval)(await r.text());
 });
