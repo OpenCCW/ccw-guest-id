@@ -29,7 +29,6 @@
   },
   "devDependencies": {
     "@bddjr/ccw-guest-id": "link:",
-    "esbuild": "^0.28.1",
     "terser": "^5.49.2"
   },
   "dependencies": {
