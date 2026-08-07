@@ -1,0 +1,38 @@
+{
+  "name": "@bddjr/ccw-guest-id",
+  "version": "0.0.1",
+  "description": "",
+  "author": "bddjr",
+  "license": "Unlicense",
+  "type": "module",
+  "main": "main.js",
+  "types": "main.d.ts",
+  "browser": "browser.min.js",
+  "files": [
+    "main.js",
+    "main.d.ts",
+    "browser.min.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bddjr/ccw-guest-id.git"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "CCW"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@bddjr/ccw-guest-id": "link:",
+    "esbuild": "^0.28.1",
+    "terser": "^5.49.2"
+  },
+  "dependencies": {
+    "@fingerprintjs/fingerprintjs": "4.2.1"
+  }
+}
